@@ -4,9 +4,7 @@
 
 <br>
 
-1. new tags and tag order [#53](https://github.com/openmindanesth/openmind/issues/53)
-
-> tagging extracts correctly from the start 
+1. new tags and tag order [#53](https://github.com/openmindanesth/openmind/issues/53) > tagging extracts correctly from the start 
 
 > y. check for already existing extracts in extract creation page [#45](https://github.com/openmindanesth/openmind/issues/45) > done
 
@@ -18,7 +16,7 @@
 
 <br>
 
-2. Essential: Detailed source article entry #35 > required to enter preprints /non-pubmed listed
+2. Essential: Detailed source article entry [#35](https://github.com/openmindanesth/openmind/issues/35) > required to enter preprints /non-pubmed listed
 
 > y. 3rd category: peer-reviewed, non peer-reviewed, lab notes [#56](https://github.com/openmindanesth/openmind/issues/56) > this is [#35](https://github.com/openmindanesth/openmind/issues/35)
 
