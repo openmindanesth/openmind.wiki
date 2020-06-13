@@ -4,7 +4,7 @@
 
 <br>
 
-> 1. new tags and tag order [#53](https://github.com/openmindanesth/openmind/issues/53) > tagging extracts correctly from the start > done
+> y. new tags and tag order [#53](https://github.com/openmindanesth/openmind/issues/53) > tagging extracts correctly from the start > done
 
 > y. check for already existing extracts in extract creation page [#45](https://github.com/openmindanesth/openmind/issues/45) > done
 
@@ -12,16 +12,17 @@
 
 > y. source materials on extract creation page [#48](https://github.com/openmindanesth/openmind/issues/48) > done
 
-y. modify extract page: edit [#55](https://github.com/openmindanesth/openmind/issues/55): The page is done, but the actual saving of changes is not yet.
-
-
-<br>
-
-2. Essential: Detailed source article entry [#35](https://github.com/openmindanesth/openmind/issues/35) > required to enter preprints /non-pubmed listed
-
 > y. 3rd category: peer-reviewed, non peer-reviewed, lab notes [#56](https://github.com/openmindanesth/openmind/issues/56) > this is [#35](https://github.com/openmindanesth/openmind/issues/35)
 
 > y. different labels for lab notes and original articles [#47](https://github.com/openmindanesth/openmind/issues/47) > this is done? 
+
+<br>
+
+1. Figure thumbnail as visual clue [#62](https://github.com/openmindanesth/openmind/issues/62) > helps to differentiate extracts
+
+2. Essential: Detailed source article entry [#35](https://github.com/openmindanesth/openmind/issues/35) > required to enter preprints /non-pubmed listed
+
+3. modify extract page: edit [#55](https://github.com/openmindanesth/openmind/issues/55): The page is done, but the actual saving of changes is not yet.
 
 <br>
 
@@ -29,9 +30,9 @@ y. modify extract page: edit [#55](https://github.com/openmindanesth/openmind/is
 
 <br>
 
-3. extract creation page: lab notes [#49](https://github.com/openmindanesth/openmind/issues/49) > will be in large parts like [#35](https://github.com/openmindanesth/openmind/issues/35)
+4. extract creation page: lab notes [#49](https://github.com/openmindanesth/openmind/issues/49) > will be in large parts like [#35](https://github.com/openmindanesth/openmind/issues/35)
 
-4. source materials (instead of details) [#42](https://github.com/openmindanesth/openmind/issues/42) 
+5. source materials (instead of details) [#42](https://github.com/openmindanesth/openmind/issues/42) 
 
 <br>
 
@@ -40,10 +41,6 @@ y. modify extract page: edit [#55](https://github.com/openmindanesth/openmind/is
 <br>
 
 > y. Create (or find) a favicon [#28](https://github.com/openmindanesth/openmind/issues/28) > brand identity 
-
-5. Figure thumbnail as visual clue [#62](https://github.com/openmindanesth/openmind/issues/62) > helps to differentiate extracts
-
-<br>
 
 ### (Here we could invite the first benevolent contributors)
 
