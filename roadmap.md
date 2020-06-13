@@ -4,7 +4,7 @@
 
 <br>
 
-1. new tags and tag order [#53](https://github.com/openmindanesth/openmind/issues/53) > tagging extracts correctly from the start 
+> 1. new tags and tag order [#53](https://github.com/openmindanesth/openmind/issues/53) > tagging extracts correctly from the start > done
 
 > y. check for already existing extracts in extract creation page [#45](https://github.com/openmindanesth/openmind/issues/45) > done
 
@@ -12,7 +12,8 @@
 
 > y. source materials on extract creation page [#48](https://github.com/openmindanesth/openmind/issues/48) > done
 
-> y. modify extract page: edit [#55](https://github.com/openmindanesth/openmind/issues/55) > done
+y. modify extract page: edit [#55](https://github.com/openmindanesth/openmind/issues/55): The page is done, but the actual saving of changes is not yet.
+
 
 <br>
 
