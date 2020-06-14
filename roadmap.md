@@ -74,6 +74,12 @@ Although this is risky, as users with bad experience are difficult to convince a
 
 <br>
 
+Authors' names extraction [#69](https://github.com/openmindanesth/openmind/issues/69) > bug
+
+Link to original article [#70](https://github.com/openmindanesth/openmind/issues/70) > convenience
+
+<br>
+
 ## Stage 4: Here we can invite external contributors
 
 <br>
