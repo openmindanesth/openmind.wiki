@@ -20,9 +20,9 @@
 
 1. Figure thumbnail as visual clue [#62](https://github.com/openmindanesth/openmind/issues/62) > style fix
 
-click instead of mouse over [#67](https://github.com/openmindanesth/openmind/issues/67) > pleasant experience
+2. click instead of mouse over [#67](https://github.com/openmindanesth/openmind/issues/67) > pleasant experience
 
-"related to" layout: shifted features bug [#68](https://github.com/openmindanesth/openmind/issues/68) > bug
+2. "related to" layout: shifted features bug [#68](https://github.com/openmindanesth/openmind/issues/68) > bug
 
 2. Essential: Detailed source article entry [#35](https://github.com/openmindanesth/openmind/issues/35) > required to enter preprints /non-pubmed listed
 
