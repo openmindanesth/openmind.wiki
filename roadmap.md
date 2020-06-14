@@ -4,8 +4,6 @@
 
 <br>
 
-> y. new tags and tag order [#53](https://github.com/openmindanesth/openmind/issues/53) > tagging extracts correctly from the start > done
-
 > y. check for already existing extracts in extract creation page [#45](https://github.com/openmindanesth/openmind/issues/45) > done
 
 > y. “related to" option: extract creation page [#44](https://github.com/openmindanesth/openmind/issues/44) > done
@@ -23,6 +21,10 @@
 1b. click instead of mouse over [#67](https://github.com/openmindanesth/openmind/issues/67) > pleasant experience
 
 1c. "related to" layout: shifted features bug [#68](https://github.com/openmindanesth/openmind/issues/68) > bug
+
+1d. new tags and tag order [#53](https://github.com/openmindanesth/openmind/issues/53) > only tag order (can I help with this?)
+
+<br>
 
 2. Essential: Detailed source article entry [#35](https://github.com/openmindanesth/openmind/issues/35) > required to enter preprints /non-pubmed listed
 
