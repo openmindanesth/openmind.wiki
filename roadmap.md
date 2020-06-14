@@ -20,9 +20,9 @@
 
 1b. click instead of mouse over [#67](https://github.com/openmindanesth/openmind/issues/67) > pleasant experience
 
-1c. "related to" layout: shifted features bug [#68](https://github.com/openmindanesth/openmind/issues/68) > bug
+1c. "related to" layout: shifted features [#68](https://github.com/openmindanesth/openmind/issues/68) > bug
 
-1d. new tags and tag order [#53](https://github.com/openmindanesth/openmind/issues/53) > only tag order (can I help with this?)
+1d. new tags and tag order [#53](https://github.com/openmindanesth/openmind/issues/53) > fix tag order (can I help with this?)
 
 <br>
 
