@@ -18,7 +18,11 @@
 
 <br>
 
-1. Figure thumbnail as visual clue [#62](https://github.com/openmindanesth/openmind/issues/62) > helps to differentiate extracts
+1. Figure thumbnail as visual clue [#62](https://github.com/openmindanesth/openmind/issues/62) > style fix
+
+click instead of mouse over [#67](https://github.com/openmindanesth/openmind/issues/67) > pleasant experience
+
+"related to" layout: shifted features bug [#68](https://github.com/openmindanesth/openmind/issues/68) > bug
 
 2. Essential: Detailed source article entry [#35](https://github.com/openmindanesth/openmind/issues/35) > required to enter preprints /non-pubmed listed
 
@@ -72,7 +76,7 @@ Although this is risky, as users with bad experience are difficult to convince a
 
 <br>
 
-13. (first, very preliminary) Stats intro page [#46](https://github.com/openmindanesth/openmind/issues/46) /[#38](https://github.com/openmindanesth/openmind/issues/38) > only to watch students progress, suffices if it's visible only for us for now (see 21.)
+13. (first, very preliminary) Stats intro page [#46](https://github.com/openmindanesth/openmind/issues/46) /[#38](https://github.com/openmindanesth/openmind/issues/38) > only to watch students/contributors progress, suffices if it's visible only for us for now (see 21.)
 <br>
 
 14. extract search page: edit [#54](https://github.com/openmindanesth/openmind/issues/54)
