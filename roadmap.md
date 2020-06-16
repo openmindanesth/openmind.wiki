@@ -84,7 +84,12 @@ Link to original article [#70](https://github.com/openmindanesth/openmind/issues
 
 <br>
 
+Mobile Version [#71](https://github.com/openmindanesth/openmind/issues/71) > potential contributors may attend virtual meeting of the ISMRM with their mobile phones, let's be prepared
+
+<br>
+
 13. (first, very preliminary) Stats intro page [#46](https://github.com/openmindanesth/openmind/issues/46) /[#38](https://github.com/openmindanesth/openmind/issues/38) > only to watch students/contributors progress, suffices if it's visible only for us for now (see 21.)
+
 <br>
 
 14. extract search page: edit [#54](https://github.com/openmindanesth/openmind/issues/54)
