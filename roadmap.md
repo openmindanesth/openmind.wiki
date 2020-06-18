@@ -14,6 +14,8 @@
 
 > y. different labels for lab notes and original articles [#47](https://github.com/openmindanesth/openmind/issues/47) > this is done? 
 
+> y. new tags and tag order [#53](https://github.com/openmindanesth/openmind/issues/53) > fix tag order (can I help with this?)
+
 <br>
 
 1. Figure thumbnail as visual clue [#62](https://github.com/openmindanesth/openmind/issues/62) > style fix
@@ -21,8 +23,6 @@
 1b. click instead of mouse over [#67](https://github.com/openmindanesth/openmind/issues/67) > pleasant experience
 
 1c. "related to" layout: shifted features [#68](https://github.com/openmindanesth/openmind/issues/68) > bug
-
-1d. new tags and tag order [#53](https://github.com/openmindanesth/openmind/issues/53) > fix tag order (can I help with this?)
 
 <br>
 
