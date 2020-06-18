@@ -26,7 +26,7 @@
 
 3. Essential: Detailed source article entry [#35](https://github.com/openmindanesth/openmind/issues/35) > required to enter preprints /non-pubmed listed
 
-pubmed link, or doi, or pmc [#66](https://github.com/openmindanesth/openmind/issues/66) > saves typing in manually, prevents human errors and inconsistent referencing
+4. pubmed link, or doi, or pmc [#66](https://github.com/openmindanesth/openmind/issues/66) > saves typing in manually, prevents human errors and inconsistent referencing
 
 Figure thumbnail as visual clue [#62](https://github.com/openmindanesth/openmind/issues/62) > style fix
 
@@ -36,9 +36,9 @@ Figure thumbnail as visual clue [#62](https://github.com/openmindanesth/openmind
 
 <br>
 
-4. extract creation page: lab notes [#49](https://github.com/openmindanesth/openmind/issues/49) > will be in large parts like [#35](https://github.com/openmindanesth/openmind/issues/35)
+5. extract creation page: lab notes [#49](https://github.com/openmindanesth/openmind/issues/49) > will be in large parts like [#35](https://github.com/openmindanesth/openmind/issues/35)
 
-5. source materials (instead of details) [#42](https://github.com/openmindanesth/openmind/issues/42) 
+6. source materials (instead of details) [#42](https://github.com/openmindanesth/openmind/issues/42) 
 
 <br>
 
@@ -54,13 +54,13 @@ Although this is risky, as users with bad experience are difficult to convince a
 
 <br>
 
-6. More feedback when waiting for server [#65](https://github.com/openmindanesth/openmind/issues/65) > convenient experience for early adopters
+7. More feedback when waiting for server [#65](https://github.com/openmindanesth/openmind/issues/65) > convenient experience for early adopters
 
-7. figures sometimes jump offscreen [#63](https://github.com/openmindanesth/openmind/issues/63) > convenience 
+8. figures sometimes jump offscreen [#63](https://github.com/openmindanesth/openmind/issues/63) > convenience 
 
-8. search bar lags [#64](https://github.com/openmindanesth/openmind/issues/64) > convenience
+9. search bar lags [#64](https://github.com/openmindanesth/openmind/issues/64) > convenience
 
-9. Search by expression (advanced) [#61](https://github.com/openmindanesth/openmind/issues/61) > convenience  
+10. Search by expression (advanced) [#61](https://github.com/openmindanesth/openmind/issues/61) > convenience  
 
 <br>
 
