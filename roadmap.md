@@ -22,7 +22,7 @@
 
 1. modify extract page: edit [#55](https://github.com/openmindanesth/openmind/issues/55): The page is done, but the actual saving of changes is not yet.
 
-2. click instead of mouse over [#67](https://github.com/openmindanesth/openmind/issues/67) > pleasant experience
+2. click instead of mouse over [#67](https://github.com/openmindanesth/openmind/issues/67) > user experience
 
 3. Essential: Detailed source article entry [#35](https://github.com/openmindanesth/openmind/issues/35) > required to enter preprints /non-pubmed listed
 
