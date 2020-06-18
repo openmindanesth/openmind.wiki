@@ -20,15 +20,15 @@
 
 <br>
 
-1. Figure thumbnail as visual clue [#62](https://github.com/openmindanesth/openmind/issues/62) > style fix
+1. modify extract page: edit [#55](https://github.com/openmindanesth/openmind/issues/55): The page is done, but the actual saving of changes is not yet.
 
-1b. click instead of mouse over [#67](https://github.com/openmindanesth/openmind/issues/67) > pleasant experience
+2. click instead of mouse over [#67](https://github.com/openmindanesth/openmind/issues/67) > pleasant experience
 
-<br>
+3. Essential: Detailed source article entry [#35](https://github.com/openmindanesth/openmind/issues/35) > required to enter preprints /non-pubmed listed
 
-2. Essential: Detailed source article entry [#35](https://github.com/openmindanesth/openmind/issues/35) > required to enter preprints /non-pubmed listed
+pubmed link, or doi, or pmc [#66](https://github.com/openmindanesth/openmind/issues/66) > saves typing in manually, prevents human errors and inconsistent referencing
 
-3. modify extract page: edit [#55](https://github.com/openmindanesth/openmind/issues/55): The page is done, but the actual saving of changes is not yet.
+Figure thumbnail as visual clue [#62](https://github.com/openmindanesth/openmind/issues/62) > style fix
 
 <br>
 
@@ -61,10 +61,6 @@ Although this is risky, as users with bad experience are difficult to convince a
 8. search bar lags [#64](https://github.com/openmindanesth/openmind/issues/64) > convenience
 
 9. Search by expression (advanced) [#61](https://github.com/openmindanesth/openmind/issues/61) > convenience  
-
-<br>
-
-10. pubmed link, or doi, or pmc [#66](https://github.com/openmindanesth/openmind/issues/66) > helps to facilitate/speed up finding the link
 
 <br>
 
