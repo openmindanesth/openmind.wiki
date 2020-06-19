@@ -18,17 +18,17 @@
 
 > y. "related to" layout: shifted features [#68](https://github.com/openmindanesth/openmind/issues/68) > bug
 
+> y. click instead of mouse over [#67](https://github.com/openmindanesth/openmind/issues/67) > user experience
+
 <br>
 
 1. modify extract page: edit [#55](https://github.com/openmindanesth/openmind/issues/55): The page is done, but the actual saving of changes is not yet.
 
-2. click instead of mouse over [#67](https://github.com/openmindanesth/openmind/issues/67) > user experience
+2. Essential: Detailed source article entry [#35](https://github.com/openmindanesth/openmind/issues/35) > required to enter preprints /non-pubmed listed
 
-3. Essential: Detailed source article entry [#35](https://github.com/openmindanesth/openmind/issues/35) > required to enter preprints /non-pubmed listed
+3. pubmed link, or doi, or pmc [#66](https://github.com/openmindanesth/openmind/issues/66) > saves typing in manually, prevents human errors and inconsistent referencing
 
-4. pubmed link, or doi, or pmc [#66](https://github.com/openmindanesth/openmind/issues/66) > saves typing in manually, prevents human errors and inconsistent referencing
-
-Figure thumbnail as visual clue [#62](https://github.com/openmindanesth/openmind/issues/62) > style fix
+4. Figure thumbnail as visual clue [#62](https://github.com/openmindanesth/openmind/issues/62) > style fix
 
 <br>
 
