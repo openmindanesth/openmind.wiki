@@ -138,4 +138,6 @@ Mobile Version [#71](https://github.com/openmindanesth/openmind/issues/71) > pot
 
 30. Get a domain for the site [#17](https://github.com/openmindanesth/openmind/issues/17)
 
+31. Implementation of AI tools [#72](https://github.com/openmindanesth/openmind/issues/72)
+
 <br>
