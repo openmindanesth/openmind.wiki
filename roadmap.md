@@ -22,19 +22,19 @@
 
 <br>
 
-1. modify extract page: edit [#55](https://github.com/openmindanesth/openmind/issues/55): The page is done, but the actual saving of changes is not yet.
+1. modify extract page: edit [#55](https://github.com/openmindanesth/openmind/issues/55): The page is done, but the actual saving of changes is not yet. 
 
 2. Essential: Detailed source article entry [#35](https://github.com/openmindanesth/openmind/issues/35) > required to enter preprints /non-pubmed listed
 
 3. pubmed link, or doi, or pmc [#66](https://github.com/openmindanesth/openmind/issues/66) > saves typing in manually, prevents human errors and inconsistent referencing
-
-4. Figure thumbnail as visual clue [#62](https://github.com/openmindanesth/openmind/issues/62) > style fix
 
 <br>
 
 ## Stage 2: Here we can start to generate extracts 
 
 <br>
+
+4. Figure thumbnail as visual clue [#62](https://github.com/openmindanesth/openmind/issues/62) > style fix
 
 5. extract creation page: lab notes [#49](https://github.com/openmindanesth/openmind/issues/49) > will be in large parts like [#35](https://github.com/openmindanesth/openmind/issues/35)
 
