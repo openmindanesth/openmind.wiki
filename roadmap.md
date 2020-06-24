@@ -4,8 +4,6 @@
 
 <br>
 
-1. **bottleneck:** modify extract page: edit [#55](https://github.com/openmindanesth/openmind/issues/55): The page is done, but the actual saving of changes is not yet.
-
 2. essential: Detailed source article entry [#35](https://github.com/openmindanesth/openmind/issues/35) > required to enter preprints /non-pubmed listed
 
 3. pubmed link, or doi, or pmc [#66](https://github.com/openmindanesth/openmind/issues/66) > saves typing in manually, prevents human errors and inconsistent referencing
@@ -102,6 +100,8 @@ Although this is risky, as users with bad experience are difficult to convince a
 
 ## Closed issues
 
+> y. modify extract page: edit [#55](https://github.com/openmindanesth/openmind/issues/55) > done
+
 > y. check for already existing extracts in extract creation page [#45](https://github.com/openmindanesth/openmind/issues/45) > done
 
 > y. “related to" option: extract creation page [#44](https://github.com/openmindanesth/openmind/issues/44) > done
@@ -112,7 +112,7 @@ Although this is risky, as users with bad experience are difficult to convince a
 
 > y. different labels for lab notes and original articles [#47](https://github.com/openmindanesth/openmind/issues/47) > this is done? 
 
-> y. new tags and tag order [#53](https://github.com/openmindanesth/openmind/issues/53) > fix tag order (can I help with this?)
+> y. new tags and tag order [#53](https://github.com/openmindanesth/openmind/issues/53) > done
 
 > y. Hover windows run offscreen [#40](https://github.com/openmindanesth/openmind/issues/40) > [#63](https://github.com/openmindanesth/openmind/issues/63)
 
