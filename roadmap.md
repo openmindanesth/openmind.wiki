@@ -30,7 +30,7 @@ Although this is risky, as users with bad experience are difficult to convince a
 
 <br>
 
-7. Authors' names extraction [#69](https://github.com/openmindanesth/openmind/issues/69) > bug
+7. search list doesn't update when creating or editing extracts [#73](https://github.com/openmindanesth/openmind/issues/73)
 
 8. History display [#20](https://github.com/openmindanesth/openmind/issues/20) > if people edit extracts falsely this function reassures the original author that everything is tracked
 
@@ -101,6 +101,8 @@ Although this is risky, as users with bad experience are difficult to convince a
 ## Closed issues
 
 > y. modify extract page: edit [#55](https://github.com/openmindanesth/openmind/issues/55) > done
+
+> y. Authors' names extraction [#69](https://github.com/openmindanesth/openmind/issues/69) > done
 
 > y. check for already existing extracts in extract creation page [#45](https://github.com/openmindanesth/openmind/issues/45) > done
 
