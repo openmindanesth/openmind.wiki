@@ -20,6 +20,8 @@
 
 6. Figure thumbnail as visual clue [#62](https://github.com/openmindanesth/openmind/issues/62) > style fix
 
+7. Search by expression (advanced) [#61](https://github.com/openmindanesth/openmind/issues/61) > elemental for specify search  
+
 <br>
 
 ## Stage 3: Here we can start to create lab notes 
@@ -30,15 +32,15 @@ Although this is risky, as users with bad experience are difficult to convince a
 
 <br>
 
-7. search list doesn't update when creating or editing extracts [#73](https://github.com/openmindanesth/openmind/issues/73)
+8. search list doesn't update when creating or editing extracts [#73](https://github.com/openmindanesth/openmind/issues/73)
 
-8. History display [#20](https://github.com/openmindanesth/openmind/issues/20) > if people edit extracts falsely this function reassures the original author that everything is tracked
+9. History display [#20](https://github.com/openmindanesth/openmind/issues/20) > if people edit extracts falsely this function reassures the original author that everything is tracked
 
-9. figures sometimes jump offscreen [#63](https://github.com/openmindanesth/openmind/issues/63) > convenience 
+10. figures sometimes jump offscreen [#63](https://github.com/openmindanesth/openmind/issues/63) > convenience 
 
-10. Mobile Version [#71](https://github.com/openmindanesth/openmind/issues/71) > potential contributors may attend virtual ISMRM meeting with their mobile phones, let's be prepared
+11. Mobile Version [#71](https://github.com/openmindanesth/openmind/issues/71) > potential contributors may attend virtual ISMRM meeting with their mobile phones, let's be prepared
 
-11. Stats intro page [#46](https://github.com/openmindanesth/openmind/issues/46) /[#38](https://github.com/openmindanesth/openmind/issues/38) > landing page for overview
+12. Stats intro page [#46](https://github.com/openmindanesth/openmind/issues/46) /[#38](https://github.com/openmindanesth/openmind/issues/38) > landing page for overview
 
 <br>
 
@@ -46,13 +48,11 @@ Although this is risky, as users with bad experience are difficult to convince a
 
 <br>
 
-12. “related to" option: 3 columns design [#43](https://github.com/openmindanesth/openmind/issues/43) > already preliminarily resolved
+13. “related to" option: 3 columns design [#43](https://github.com/openmindanesth/openmind/issues/43) > already preliminarily resolved
 
-13. vote for extracts (+ points = votes) [#41](https://github.com/openmindanesth/openmind/issues/41)
+14. vote for extracts (+ points = votes) [#41](https://github.com/openmindanesth/openmind/issues/41)
 
-14. Sort order selection for extracts [#37](https://github.com/openmindanesth/openmind/issues/37)
-
-15. Search by expression (advanced) [#61](https://github.com/openmindanesth/openmind/issues/61) > convenience  
+15. Sort order selection for extracts [#37](https://github.com/openmindanesth/openmind/issues/37)
 
 16. More feedback when waiting for server [#65](https://github.com/openmindanesth/openmind/issues/65) > convenient experience for early adopters
 
