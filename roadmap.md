@@ -4,9 +4,7 @@
 
 <br>
 
-2. essential: Detailed source article entry [#35](https://github.com/openmindanesth/openmind/issues/35) > required to enter preprints /non-pubmed listed
-
-3. pubmed link, or doi, or pmc [#66](https://github.com/openmindanesth/openmind/issues/66) > saves typing in manually, prevents human errors and inconsistent referencing
+1. pubmed link, or doi, or pmc [#66](https://github.com/openmindanesth/openmind/issues/66) > saves typing in manually, prevents human errors and inconsistent referencing
 
 <br>
 
@@ -14,13 +12,13 @@
 
 <br>
 
-4. extract creation page: lab notes [#49](https://github.com/openmindanesth/openmind/issues/49) > will be in large parts like [#35](https://github.com/openmindanesth/openmind/issues/35)
+2. source materials (instead of details) [#42](https://github.com/openmindanesth/openmind/issues/42) 
 
-5. source materials (instead of details) [#42](https://github.com/openmindanesth/openmind/issues/42) 
+3. Figure thumbnail as visual clue [#62](https://github.com/openmindanesth/openmind/issues/62) > style fix
 
-6. Figure thumbnail as visual clue [#62](https://github.com/openmindanesth/openmind/issues/62) > style fix
+4. Search by expression (advanced) [#61](https://github.com/openmindanesth/openmind/issues/61) > elemental for specify search  
 
-7. Search by expression (advanced) [#61](https://github.com/openmindanesth/openmind/issues/61) > elemental for specify search  
+5. Hide detailed source article entry [#74](https://github.com/openmindanesth/openmind/issues/74)?
 
 <br>
 
@@ -32,15 +30,13 @@ Although this is risky, as users with bad experience are difficult to convince a
 
 <br>
 
-8. search list doesn't update when creating or editing extracts [#73](https://github.com/openmindanesth/openmind/issues/73)
+6. search list doesn't update when creating or editing extracts [#73](https://github.com/openmindanesth/openmind/issues/73)
 
-9. History display [#20](https://github.com/openmindanesth/openmind/issues/20) > if people edit extracts falsely this function reassures the original author that everything is tracked
+7. figures sometimes jump offscreen [#63](https://github.com/openmindanesth/openmind/issues/63) > convenience 
 
-10. figures sometimes jump offscreen [#63](https://github.com/openmindanesth/openmind/issues/63) > convenience 
+8. Mobile Version [#71](https://github.com/openmindanesth/openmind/issues/71) > potential contributors may attend virtual ISMRM meeting with their mobile phones, let's be prepared
 
-11. Mobile Version [#71](https://github.com/openmindanesth/openmind/issues/71) > potential contributors may attend virtual ISMRM meeting with their mobile phones, let's be prepared
-
-12. Stats intro page [#46](https://github.com/openmindanesth/openmind/issues/46) /[#38](https://github.com/openmindanesth/openmind/issues/38) > landing page for overview
+9. Stats intro page [#46](https://github.com/openmindanesth/openmind/issues/46) /[#38](https://github.com/openmindanesth/openmind/issues/38) > landing page for overview
 
 <br>
 
@@ -99,6 +95,12 @@ Although this is risky, as users with bad experience are difficult to convince a
 <br>
 
 ## Closed issues
+
+> y. History display [#20](https://github.com/openmindanesth/openmind/issues/20) > if people edit extracts falsely this function reassures the original author that everything is tracked
+
+> y. essential: Detailed source article entry [#35](https://github.com/openmindanesth/openmind/issues/35) > required to enter preprints /non-pubmed listed
+
+> y. extract creation page: lab notes [#49](https://github.com/openmindanesth/openmind/issues/49) > will be in large parts like [#35](https://github.com/openmindanesth/openmind/issues/35)
 
 > y. modify extract page: edit [#55](https://github.com/openmindanesth/openmind/issues/55) > done
 
