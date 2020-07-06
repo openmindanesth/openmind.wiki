@@ -6,6 +6,10 @@
 
 1. pubmed link, or doi, or pmc [#66](https://github.com/openmindanesth/openmind/issues/66) > saves typing in manually, prevents human errors and inconsistent referencing
 
+edit extract "related to" [#75](https://github.com/openmindanesth/openmind/issues/75) > bug
+
+delete extracts [#76](https://github.com/openmindanesth/openmind/issues/76)
+
 <br>
 
 ## Stage 2: Here we can start to generate extracts 
