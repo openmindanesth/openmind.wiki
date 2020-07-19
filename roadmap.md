@@ -12,9 +12,13 @@
 
 2. Mobile Version [#71](https://github.com/openmindanesth/openmind/issues/71) > potential contributors likely attend virtual ISMRM meeting with their mobile phones, let's be prepared
 
-8. Limit figure size in editor [#79](https://github.com/openmindanesth/openmind/issues/79)
+3. sort by: source publication date [#83](https://github.com/openmindanesth/openmind/issues/83)
 
-19. Detailed extract view [#25](https://github.com/openmindanesth/openmind/issues/25)
+<br>
+
+6. Limit figure size in editor [#79](https://github.com/openmindanesth/openmind/issues/79)
+
+7. Detailed extract view [#25](https://github.com/openmindanesth/openmind/issues/25)
 
 33. move history from search page to detailed extract view [#54](https://github.com/openmindanesth/openmind/issues/54) 
 
