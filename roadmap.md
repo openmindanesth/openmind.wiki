@@ -1,46 +1,30 @@
 # Roadmap /Priority List
 
-## Stage 1: Basic infrastructure for creating extracts
-
+## Stage 3: Here we can start to create lab notes & invite the first benevolent contributors 
+### although this is risky, as users with bad experience are difficult to convince again.
 <br>
 
-1. pubmed link, or doi, or pmc [#66](https://github.com/openmindanesth/openmind/issues/66) > saves typing in manually, prevents human errors and inconsistent referencing
+1. edit extract "related to" [#75](https://github.com/openmindanesth/openmind/issues/75) > bug
 
-edit extract "related to" [#75](https://github.com/openmindanesth/openmind/issues/75) > bug
-
-delete extracts [#76](https://github.com/openmindanesth/openmind/issues/76)
-
-<br>
-
-## Stage 2: Here we can start to generate extracts 
-
-<br>
-
-2. source materials (instead of details) [#42](https://github.com/openmindanesth/openmind/issues/42) 
-
-3. Figure thumbnail as visual clue [#62](https://github.com/openmindanesth/openmind/issues/62) > style fix
+3. Let's use "repos" instead of "resources" + perc scaling of input window [#42](https://github.com/openmindanesth/openmind/issues/42) 
 
 4. Search by expression (advanced) [#61](https://github.com/openmindanesth/openmind/issues/61) > elemental for specify search  
 
-5. Hide detailed source article entry [#74](https://github.com/openmindanesth/openmind/issues/74)?
+2. Mobile Version [#71](https://github.com/openmindanesth/openmind/issues/71) > potential contributors likely attend virtual ISMRM meeting with their mobile phones, let's be prepared
 
-<br>
+8. Limit figure size in editor [#79](https://github.com/openmindanesth/openmind/issues/79)
 
-## Stage 3: Here we can start to create lab notes 
+19. Detailed extract view [#25](https://github.com/openmindanesth/openmind/issues/25)
 
-### & invite the first benevolent contributors
-
-Although this is risky, as users with bad experience are difficult to convince again. 
-
-<br>
-
-6. search list doesn't update when creating or editing extracts [#73](https://github.com/openmindanesth/openmind/issues/73)
+33. move history from search page to detailed extract view [#54](https://github.com/openmindanesth/openmind/issues/54) 
 
 7. figures sometimes jump offscreen [#63](https://github.com/openmindanesth/openmind/issues/63) > convenience 
 
-8. Mobile Version [#71](https://github.com/openmindanesth/openmind/issues/71) > potential contributors may attend virtual ISMRM meeting with their mobile phones, let's be prepared
+5. Basic style formatting for extracts and figure captions [#82](https://github.com/openmindanesth/openmind/issues/82)
 
 9. Stats intro page [#46](https://github.com/openmindanesth/openmind/issues/46) /[#38](https://github.com/openmindanesth/openmind/issues/38) > landing page for overview
+
+10. edit comments #77
 
 <br>
 
@@ -48,7 +32,9 @@ Although this is risky, as users with bad experience are difficult to convince a
 
 <br>
 
-13. “related to" option: 3 columns design [#43](https://github.com/openmindanesth/openmind/issues/43) > already preliminarily resolved
+1. Comment on relations [#81](https://github.com/openmindanesth/openmind/issues/81) > should be done from early on
+
+2. “related to" option: 3 columns design [#43](https://github.com/openmindanesth/openmind/issues/43) > already preliminarily resolved
 
 14. vote for extracts (+ points = votes) [#41](https://github.com/openmindanesth/openmind/issues/41)
 
@@ -60,11 +46,11 @@ Although this is risky, as users with bad experience are difficult to convince a
 
 18. Reproducibility /non-reproducibility [#59](https://github.com/openmindanesth/openmind/issues/59) > particularly valuable for lab notes 
 
-19. Extract detailed view [#25](https://github.com/openmindanesth/openmind/issues/25)
-
 20. search bar lags [#64](https://github.com/openmindanesth/openmind/issues/64) > convenience
 
 21. (Nice, more advanced) Stats intro page [#46](https://github.com/openmindanesth/openmind/issues/46) /[#38](https://github.com/openmindanesth/openmind/issues/38) 
+
+8. Customize your OpenMind relations (toward network visualization) #80
 
 22. “related to": Network visualization [#52](https://github.com/openmindanesth/openmind/issues/52) 
 
@@ -78,9 +64,9 @@ Although this is risky, as users with bad experience are difficult to convince a
 
 <br>
 
-25. night and day mode (highly irrelevant, but nice) [#51](https://github.com/openmindanesth/openmind/issues/51) 
+1. night and day mode (highly irrelevant, but nice) [#51](https://github.com/openmindanesth/openmind/issues/51) 
 
-26. Remain logged in when "keep me logged in" is selected on login page [#29](https://github.com/openmindanesth/openmind/issues/29)
+2. Remain logged in when "keep me logged in" is selected on login page [#29](https://github.com/openmindanesth/openmind/issues/29)
 
 27. Tag creation [#27](https://github.com/openmindanesth/openmind/issues/27)
 
@@ -94,11 +80,22 @@ Although this is risky, as users with bad experience are difficult to convince a
 
 32. Top bar styling looks awful in chrome [#31](https://github.com/openmindanesth/openmind/issues/31) 
 
-33. extract search page: edit [#54](https://github.com/openmindanesth/openmind/issues/54)
-
 <br>
 
 ## Closed issues
+
+## Stage 1: Basic infrastructure for creating extracts > done
+## Stage 2: Here we can start to generate extracts > done 
+
+> y. search list doesn't update when creating or editing extracts [#73](https://github.com/openmindanesth/openmind/issues/73)
+
+> y. Figure thumbnail as visual clue [#62](https://github.com/openmindanesth/openmind/issues/62) > style fix
+
+> y. Hide detailed source article entry [#74](https://github.com/openmindanesth/openmind/issues/74)?
+
+> y. pubmed link, or doi, or pmc [#66](https://github.com/openmindanesth/openmind/issues/66) > saves typing in manually, prevents human errors and inconsistent referencing
+
+> y. delete extracts [#76](https://github.com/openmindanesth/openmind/issues/76)
 
 > y. History display [#20](https://github.com/openmindanesth/openmind/issues/20) > if people edit extracts falsely this function reassures the original author that everything is tracked
 
