@@ -88,8 +88,8 @@
 
 ## Closed issues
 
-## Stage 1: Basic infrastructure for creating extracts > done
-## Stage 2: Here we can start to generate extracts > done 
+### Stage 1: Basic infrastructure for creating extracts > done
+### Stage 2: Here we can start to generate extracts > done 
 
 > y. search list doesn't update when creating or editing extracts [#73](https://github.com/openmindanesth/openmind/issues/73)
 
