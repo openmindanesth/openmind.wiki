@@ -20,7 +20,7 @@
 
 7. Detailed extract view [#25](https://github.com/openmindanesth/openmind/issues/25)
 
-33. move history from search page to detailed extract view [#54](https://github.com/openmindanesth/openmind/issues/54) 
+33. move history from search page to detailed extract view [#84](https://github.com/openmindanesth/openmind/issues/84) 
 
 7. figures sometimes jump offscreen [#63](https://github.com/openmindanesth/openmind/issues/63) > convenience 
 
