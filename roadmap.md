@@ -28,7 +28,7 @@
 
 9. Stats intro page [#46](https://github.com/openmindanesth/openmind/issues/46) /[#38](https://github.com/openmindanesth/openmind/issues/38) > landing page for overview
 
-10. edit comments [#77](https://github.com/openmindanesth/openmind/issues/46) /[#77]
+10. edit comments [#77](https://github.com/openmindanesth/openmind/issues/77)
 
 <br>
 
