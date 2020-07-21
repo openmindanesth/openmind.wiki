@@ -14,6 +14,8 @@
 
 3. sort by: source publication date [#83](https://github.com/openmindanesth/openmind/issues/83)
 
+4. new tag: modality > observation > behavior /reflex [#87](https://github.com/openmindanesth/openmind/issues/87)
+
 <br>
 
 6. Limit figure size in editor [#79](https://github.com/openmindanesth/openmind/issues/79)
