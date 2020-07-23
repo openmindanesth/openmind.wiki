@@ -6,21 +6,15 @@
 
 1. edit extract "related to" [#75](https://github.com/openmindanesth/openmind/issues/75) > bug
 
-3. Let's use "repos" instead of "resources" + perc scaling of input window [#42](https://github.com/openmindanesth/openmind/issues/42) 
-
 4. Search by expression (advanced) [#61](https://github.com/openmindanesth/openmind/issues/61) > elemental for specify search  
 
 2. Mobile Version [#71](https://github.com/openmindanesth/openmind/issues/71) > potential contributors likely attend virtual ISMRM meeting with their mobile phones, let's be prepared
-
-3. sort by: source publication date [#83](https://github.com/openmindanesth/openmind/issues/83)
 
 4. new tag: modality > observation > behavior /reflex [#87](https://github.com/openmindanesth/openmind/issues/87)
 
 <br>
 
-6. Limit figure size in editor [#79](https://github.com/openmindanesth/openmind/issues/79)
-
-7. Detailed extract view [#25](https://github.com/openmindanesth/openmind/issues/25)
+5. Detailed extract view [#25](https://github.com/openmindanesth/openmind/issues/25)
 
 33. move history from search page to detailed extract view [#84](https://github.com/openmindanesth/openmind/issues/84) 
 
@@ -92,6 +86,12 @@
 
 ### Stage 1: Basic infrastructure for creating extracts > done
 ### Stage 2: Here we can start to generate extracts > done 
+
+> y. Let's use "repos" instead of "resources" + perc scaling of input window [#42](https://github.com/openmindanesth/openmind/issues/42) 
+
+> y. sort by: source publication date [#83](https://github.com/openmindanesth/openmind/issues/83)
+
+> y. Limit figure size in editor [#79](https://github.com/openmindanesth/openmind/issues/79)
 
 > y. search list doesn't update when creating or editing extracts [#73](https://github.com/openmindanesth/openmind/issues/73)
 
