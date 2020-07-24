@@ -14,7 +14,9 @@
 
 <br>
 
-5. Detailed extract view [#25](https://github.com/openmindanesth/openmind/issues/25)
+5. Manually created extract info [#88](https://github.com/openmindanesth/openmind/issues/88)
+
+6. Detailed extract view [#25](https://github.com/openmindanesth/openmind/issues/25)
 
 33. move history from search page to detailed extract view [#84](https://github.com/openmindanesth/openmind/issues/84) 
 
