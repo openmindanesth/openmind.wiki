@@ -4,13 +4,19 @@
 ### although this is risky, as users with bad experience are difficult to convince again.
 <br>
 
-1. edit extract "related to" [#75](https://github.com/openmindanesth/openmind/issues/75) > bug
+1. going back from mouse over to click for figures and info? [#93](https://github.com/openmindanesth/openmind/issues/93)
+
+2. edit extract "related to" [#75](https://github.com/openmindanesth/openmind/issues/75) > bug
 
 4. Search by expression (advanced) [#61](https://github.com/openmindanesth/openmind/issues/61) > elemental for specify search  
 
 2. Mobile Version [#71](https://github.com/openmindanesth/openmind/issues/71) > potential contributors likely attend virtual ISMRM meeting with their mobile phones, let's be prepared
 
 4. new tag: modality > observation > behavior /reflex [#87](https://github.com/openmindanesth/openmind/issues/87)
+
+5. what's incomplete in your lab note? [#91](https://github.com/openmindanesth/openmind/issues/91)
+
+6. more than 1 PI for lab notes [#92](https://github.com/openmindanesth/openmind/issues/92)
 
 <br>
 
