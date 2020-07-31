@@ -48,8 +48,6 @@
 
 18. Reproducibility /non-reproducibility [#59](https://github.com/openmindanesth/openmind/issues/59) > particularly valuable for lab notes 
 
-20. search bar lags [#64](https://github.com/openmindanesth/openmind/issues/64) > convenience
-
 21. (Nice, more advanced) Stats intro page [#46](https://github.com/openmindanesth/openmind/issues/46) /[#38](https://github.com/openmindanesth/openmind/issues/38) 
 
 8. Customize your OpenMind relations (toward network visualization) #80
@@ -88,6 +86,8 @@
 
 ### Stage 1: Basic infrastructure for creating extracts > done
 ### Stage 2: Here we can start to generate extracts > done 
+
+> y. search bar lags [#64](https://github.com/openmindanesth/openmind/issues/64) > convenience
 
 > y. Let's use "repos" instead of "resources" + perc scaling of input window [#42](https://github.com/openmindanesth/openmind/issues/42) 
 
