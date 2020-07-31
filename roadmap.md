@@ -22,6 +22,8 @@
 
 33. move history from search page to detailed extract view [#84](https://github.com/openmindanesth/openmind/issues/84) 
 
+34. deleting empty "repos" from extract [#90](https://github.com/openmindanesth/openmind/issues/90)
+
 7. figures sometimes jump offscreen [#63](https://github.com/openmindanesth/openmind/issues/63) > convenience 
 
 5. Basic style formatting for extracts and figure captions [#82](https://github.com/openmindanesth/openmind/issues/82)
