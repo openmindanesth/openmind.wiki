@@ -20,9 +20,9 @@
 
 <br>
 
-5. Manually created extract info [#88](https://github.com/openmindanesth/openmind/issues/88)
+8. Manually created extract info [#88](https://github.com/openmindanesth/openmind/issues/88)
 
-6. Detailed extract view [#25](https://github.com/openmindanesth/openmind/issues/25)
+9. Detailed extract view [#25](https://github.com/openmindanesth/openmind/issues/25)
 
 7. "repos" as an extract-like element [#89](https://github.com/openmindanesth/openmind/issues/89)
 
