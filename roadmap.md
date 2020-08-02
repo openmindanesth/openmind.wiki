@@ -16,6 +16,8 @@
 
 6. more than 1 PI for lab notes [#92](https://github.com/openmindanesth/openmind/issues/92)
 
+7. labnote date should be just the year [#94](https://github.com/openmindanesth/openmind/issues/94)
+
 <br>
 
 5. Manually created extract info [#88](https://github.com/openmindanesth/openmind/issues/88)
