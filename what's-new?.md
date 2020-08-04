@@ -1,4 +1,4 @@
-## turn and face the strange (ch-ch-changes)
+## turn and face the strange
 
 2020/08/01. Disabled figure and info expanding on mouse-over, as pop-ups can lower efficiency to navigate.
 
