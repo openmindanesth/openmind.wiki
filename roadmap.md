@@ -12,8 +12,6 @@
 
 4. new tag: modality > observation > behavior /reflex [#87](https://github.com/openmindanesth/openmind/issues/87)
 
-5. what's incomplete in your lab note? [#91](https://github.com/openmindanesth/openmind/issues/91)
-
 6. more than 1 PI for lab notes [#92](https://github.com/openmindanesth/openmind/issues/92)
 
 7. labnote date should be just the year [#94](https://github.com/openmindanesth/openmind/issues/94)
@@ -27,8 +25,6 @@
 7. "repos" as an extract-like element [#89](https://github.com/openmindanesth/openmind/issues/89)
 
 33. move history from search page to detailed extract view [#84](https://github.com/openmindanesth/openmind/issues/84) 
-
-34. deleting empty "repos" from extract [#90](https://github.com/openmindanesth/openmind/issues/90)
 
 5. Basic style formatting for extracts and figure captions [#82](https://github.com/openmindanesth/openmind/issues/82)
 
@@ -94,6 +90,10 @@
 
 ### Stage 1: Basic infrastructure for creating extracts > done
 ### Stage 2: Here we can start to generate extracts > done 
+
+> y. deleting empty "repos" from extract [#90](https://github.com/openmindanesth/openmind/issues/90)
+
+> y. what's incomplete in your lab note? [#91](https://github.com/openmindanesth/openmind/issues/91)
 
 > y. going back from mouse over to click for figures and info? [#93](https://github.com/openmindanesth/openmind/issues/93)
 
