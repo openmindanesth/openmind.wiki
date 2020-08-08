@@ -4,9 +4,9 @@
 ### although this is risky, as users with bad experience are difficult to convince again.
 <br>
 
-2. Mobile Version [#71](https://github.com/openmindanesth/openmind/issues/71) > potential contributors likely attend virtual ISMRM meeting with their mobile phones, let's be prepared
+1. Mobile Version [#71](https://github.com/openmindanesth/openmind/issues/71) > potential contributors likely attend virtual ISMRM meeting with their mobile phones, let's be prepared
 
-1. more than 1 PI for lab notes [#92](https://github.com/openmindanesth/openmind/issues/92)
+2. more than 1 PI for lab notes [#92](https://github.com/openmindanesth/openmind/issues/92)
 
 2. show empty features on extract in grey [#90](https://github.com/openmindanesth/openmind/issues/90)
 
