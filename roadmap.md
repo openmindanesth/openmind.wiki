@@ -4,15 +4,19 @@
 ### although this is risky, as users with bad experience are difficult to convince again.
 <br>
 
-1. edit extract "related to" [#75](https://github.com/openmindanesth/openmind/issues/75) > bug
+2. Mobile Version [#71](https://github.com/openmindanesth/openmind/issues/71) > potential contributors likely attend virtual ISMRM meeting with their mobile phones, let's be prepared
+
+1. more than 1 PI for lab notes [#92](https://github.com/openmindanesth/openmind/issues/92)
+
+2. show empty features on extract in grey [#90](https://github.com/openmindanesth/openmind/issues/90)
+
+3. edit extract "related to" [#75](https://github.com/openmindanesth/openmind/issues/75) > bug
+
+7. "repos" as an extract-like element [#89](https://github.com/openmindanesth/openmind/issues/89)
 
 2. Search by expression (advanced) [#61](https://github.com/openmindanesth/openmind/issues/61) > elemental for specify search  
 
-2. Mobile Version [#71](https://github.com/openmindanesth/openmind/issues/71) > potential contributors likely attend virtual ISMRM meeting with their mobile phones, let's be prepared
-
 4. new tag: modality > observation > behavior /reflex [#87](https://github.com/openmindanesth/openmind/issues/87)
-
-6. more than 1 PI for lab notes [#92](https://github.com/openmindanesth/openmind/issues/92)
 
 7. labnote date should be just the year [#94](https://github.com/openmindanesth/openmind/issues/94)
 
@@ -21,8 +25,6 @@
 8. Manually created extract info [#88](https://github.com/openmindanesth/openmind/issues/88)
 
 9. Detailed extract view [#25](https://github.com/openmindanesth/openmind/issues/25)
-
-7. "repos" as an extract-like element [#89](https://github.com/openmindanesth/openmind/issues/89)
 
 33. move history from search page to detailed extract view [#84](https://github.com/openmindanesth/openmind/issues/84) 
 
