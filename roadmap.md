@@ -6,8 +6,6 @@
 
 1. Mobile Version [#71](https://github.com/openmindanesth/openmind/issues/71) > potential contributors likely attend virtual ISMRM meeting with their mobile phones, let's be prepared
 
-2. more than 1 PI for lab notes [#92](https://github.com/openmindanesth/openmind/issues/92)
-
 3. edit extract "related to" [#75](https://github.com/openmindanesth/openmind/issues/75) > bug
 
 7. "repos" as an extract-like element [#89](https://github.com/openmindanesth/openmind/issues/89)
@@ -90,6 +88,8 @@
 
 ### Stage 1: Basic infrastructure for creating extracts > done
 ### Stage 2: Here we can start to generate extracts > done 
+
+> y. more than 1 PI for lab notes [#92](https://github.com/openmindanesth/openmind/issues/92)
 
 > y. show empty features on extract in grey [#90](https://github.com/openmindanesth/openmind/issues/90)
 
