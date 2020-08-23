@@ -4,7 +4,7 @@
 ### although this is risky, as users with bad experience are difficult to convince again.
 <br>
 
-1. Mobile Version [#71](https://github.com/openmindanesth/openmind/issues/71) > collapsed /expandable search bar while scrolling through
+1. Mobile Version [#71](https://github.com/openmindanesth/openmind/issues/71) > collapsed /expandable search bar while scrolling through extracts
 
 7. "repos" as an extract-like element [#89](https://github.com/openmindanesth/openmind/issues/89)
 
