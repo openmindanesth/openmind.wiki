@@ -4,7 +4,7 @@
 ### although this is risky, as users with bad experience are difficult to convince again.
 <br>
 
-1. Mobile Version [#71](https://github.com/openmindanesth/openmind/issues/71) > potential contributors likely attend virtual ISMRM meeting with their mobile phones, let's be prepared
+1. Mobile Version [#71](https://github.com/openmindanesth/openmind/issues/71) > collapsed /expandable search bar while scrolling through
 
 7. "repos" as an extract-like element [#89](https://github.com/openmindanesth/openmind/issues/89)
 
