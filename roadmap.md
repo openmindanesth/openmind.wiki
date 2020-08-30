@@ -6,17 +6,15 @@
 
 1. Search by expression (advanced) [#61](https://github.com/openmindanesth/openmind/issues/61) > add search terms to narrow down  
 
-2. Mobile Version [#71](https://github.com/openmindanesth/openmind/issues/71) > collapsed /expandable search bar while scrolling through extracts
+2. "repos" as an extract-like element [#89](https://github.com/openmindanesth/openmind/issues/89)
 
-7. "repos" as an extract-like element [#89](https://github.com/openmindanesth/openmind/issues/89)
+3. new tag: modality > observation > behavior /reflex [#87](https://github.com/openmindanesth/openmind/issues/87)
 
-4. new tag: modality > observation > behavior /reflex [#87](https://github.com/openmindanesth/openmind/issues/87)
-
-7. labnote date should be just the year [#94](https://github.com/openmindanesth/openmind/issues/94)
+4. labnote date should be just the year [#94](https://github.com/openmindanesth/openmind/issues/94)
 
 <br>
 
-8. Manually created extract info [#88](https://github.com/openmindanesth/openmind/issues/88)
+5. Manually created extract info [#88](https://github.com/openmindanesth/openmind/issues/88)
 
 9. Detailed extract view [#25](https://github.com/openmindanesth/openmind/issues/25)
 
@@ -27,6 +25,8 @@
 9. Stats intro page [#46](https://github.com/openmindanesth/openmind/issues/46) /[#38](https://github.com/openmindanesth/openmind/issues/38) > landing page for overview
 
 10. edit comments [#77](https://github.com/openmindanesth/openmind/issues/77)
+
+2. Mobile Version [#71](https://github.com/openmindanesth/openmind/issues/71) > collapsed /expandable search bar while scrolling through extracts
 
 <br>
 
