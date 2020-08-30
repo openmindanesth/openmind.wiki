@@ -4,11 +4,11 @@
 ### although this is risky, as users with bad experience are difficult to convince again.
 <br>
 
-1. Mobile Version [#71](https://github.com/openmindanesth/openmind/issues/71) > collapsed /expandable search bar while scrolling through extracts
+1. Search by expression (advanced) [#61](https://github.com/openmindanesth/openmind/issues/61) > add search terms to narrow down  
+
+2. Mobile Version [#71](https://github.com/openmindanesth/openmind/issues/71) > collapsed /expandable search bar while scrolling through extracts
 
 7. "repos" as an extract-like element [#89](https://github.com/openmindanesth/openmind/issues/89)
-
-2. Search by expression (advanced) [#61](https://github.com/openmindanesth/openmind/issues/61) > elemental for specify search  
 
 4. new tag: modality > observation > behavior /reflex [#87](https://github.com/openmindanesth/openmind/issues/87)
 
