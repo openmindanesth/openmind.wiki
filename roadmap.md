@@ -6,6 +6,8 @@
 
 1. Search by expression (advanced) [#61](https://github.com/openmindanesth/openmind/issues/61) > add search terms to narrow down  
 
+9. Stats intro page [#46](https://github.com/openmindanesth/openmind/issues/46) /[#38](https://github.com/openmindanesth/openmind/issues/38) > landing page for overview
+
 2. "repos" as an extract-like element [#89](https://github.com/openmindanesth/openmind/issues/89)
 
 3. new tag: modality > observation > behavior /reflex [#87](https://github.com/openmindanesth/openmind/issues/87)
@@ -21,8 +23,6 @@
 33. move history from search page to detailed extract view [#84](https://github.com/openmindanesth/openmind/issues/84) 
 
 5. Basic style formatting for extracts and figure captions [#82](https://github.com/openmindanesth/openmind/issues/82)
-
-9. Stats intro page [#46](https://github.com/openmindanesth/openmind/issues/46) /[#38](https://github.com/openmindanesth/openmind/issues/38) > landing page for overview
 
 10. edit comments [#77](https://github.com/openmindanesth/openmind/issues/77)
 
