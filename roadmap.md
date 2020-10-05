@@ -6,19 +6,27 @@
 
 1. Search by expression (advanced) [#61](https://github.com/openmindanesth/openmind/issues/61) > add search terms to narrow down  
 
-9. Stats intro page [#46](https://github.com/openmindanesth/openmind/issues/46) /[#38](https://github.com/openmindanesth/openmind/issues/38) > landing page for overview
-
 2. "repos" as an extract-like element [#89](https://github.com/openmindanesth/openmind/issues/89)
 
-3. new tag: modality > observation > behavior /reflex [#87](https://github.com/openmindanesth/openmind/issues/87)
+1. Comment on relations [#81](https://github.com/openmindanesth/openmind/issues/81) > should be done from early on
 
-4. labnote date should be just the year [#94](https://github.com/openmindanesth/openmind/issues/94)
+9. Detailed extract view [#25](https://github.com/openmindanesth/openmind/issues/25)
+
+22. “related to": Network visualization [#52](https://github.com/openmindanesth/openmind/issues/52) 
+
+24. OpenMindMaps – hyperthesis, group projects, and dynamic narratives based on the OM infrastructure [#58](https://github.com/openmindanesth/openmind/issues/58)
+
+23. Profiles [#16](https://github.com/openmindanesth/openmind/issues/16)
+
+9. Stats intro page [#46](https://github.com/openmindanesth/openmind/issues/46) /[#38](https://github.com/openmindanesth/openmind/issues/38) > landing page for overview
 
 <br>
 
-5. Manually created extract info [#88](https://github.com/openmindanesth/openmind/issues/88)
+1. new tag: modality > observation > behavior /reflex [#87](https://github.com/openmindanesth/openmind/issues/87)
 
-9. Detailed extract view [#25](https://github.com/openmindanesth/openmind/issues/25)
+2. labnote date should be just the year [#94](https://github.com/openmindanesth/openmind/issues/94)
+
+5. Manually created extract info [#88](https://github.com/openmindanesth/openmind/issues/88)
 
 33. move history from search page to detailed extract view [#84](https://github.com/openmindanesth/openmind/issues/84) 
 
@@ -33,8 +41,6 @@
 ## Stage 4: Here we could already present it at the ISMRM & apply for grants
 
 <br>
-
-1. Comment on relations [#81](https://github.com/openmindanesth/openmind/issues/81) > should be done from early on
 
 2. “related to" option: 3 columns design [#43](https://github.com/openmindanesth/openmind/issues/43) > already preliminarily resolved
 
@@ -51,12 +57,6 @@
 21. (Nice, more advanced) Stats intro page [#46](https://github.com/openmindanesth/openmind/issues/46) /[#38](https://github.com/openmindanesth/openmind/issues/38) 
 
 8. Customize your OpenMind relations (toward network visualization) #80
-
-22. “related to": Network visualization [#52](https://github.com/openmindanesth/openmind/issues/52) 
-
-23. Profiles [#16](https://github.com/openmindanesth/openmind/issues/16)
-
-24. OpenMindMaps – hyperthesis, group projects, and dynamic narratives based on the OM infrastructure [#58](https://github.com/openmindanesth/openmind/issues/58)
 
 <br>
 
