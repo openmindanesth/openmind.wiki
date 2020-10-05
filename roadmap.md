@@ -1,7 +1,7 @@
 # Roadmap /Priority List
 
-## Stage 3: Here we can start to create lab notes & invite the first benevolent contributors 
-### although this is risky, as users with bad experience are difficult to convince again.
+## High Priority Issues
+
 <br>
 
 1. Search by expression (advanced) [#61](https://github.com/openmindanesth/openmind/issues/61) > add search terms to narrow down  
@@ -22,6 +22,10 @@
 
 <br>
 
+## Priority Issues
+
+<br>
+
 1. new tag: modality > observation > behavior /reflex [#87](https://github.com/openmindanesth/openmind/issues/87)
 
 2. labnote date should be just the year [#94](https://github.com/openmindanesth/openmind/issues/94)
@@ -35,12 +39,6 @@
 10. edit comments [#77](https://github.com/openmindanesth/openmind/issues/77)
 
 2. Mobile Version [#71](https://github.com/openmindanesth/openmind/issues/71) > collapsed /expandable search bar while scrolling through extracts
-
-<br>
-
-## Stage 4: Here we could already present it at the ISMRM & apply for grants
-
-<br>
 
 2. “related to" option: 3 columns design [#43](https://github.com/openmindanesth/openmind/issues/43) > already preliminarily resolved
 
@@ -60,8 +58,7 @@
 
 <br>
 
-## Stage 5 (fingers crossed): Here I would love to present it at the ISMRM & apply for grants
-
+## Nice to Haves
 <br>
 
 1. night and day mode (highly irrelevant, but nice) [#51](https://github.com/openmindanesth/openmind/issues/51) 
