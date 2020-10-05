@@ -10,11 +10,11 @@
 
 24. OpenMindMaps – hyperthesis, group projects, and dynamic narratives based on the OM infrastructure [#58](https://github.com/openmindanesth/openmind/issues/58)
 
+22. “related to": Network visualization [#52](https://github.com/openmindanesth/openmind/issues/52) 
+
 1. Comment on relations [#81](https://github.com/openmindanesth/openmind/issues/81) > should be done from early on
 
 9. Detailed extract view [#25](https://github.com/openmindanesth/openmind/issues/25)
-
-22. “related to": Network visualization [#52](https://github.com/openmindanesth/openmind/issues/52) 
 
 23. Profiles [#16](https://github.com/openmindanesth/openmind/issues/16)
 
@@ -22,7 +22,7 @@
 
 <br>
 
-## Priority Issues
+## Open Issues
 
 <br>
 
@@ -58,7 +58,7 @@
 
 <br>
 
-## Nice to Haves
+## Future Work
 <br>
 
 1. night and day mode (highly irrelevant, but nice) [#51](https://github.com/openmindanesth/openmind/issues/51) 
