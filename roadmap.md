@@ -2,8 +2,6 @@
 
 ## High Priority Issues
 
-<br>
-
 1. Search by expression (advanced) [#61](https://github.com/openmindanesth/openmind/issues/61) > add search terms to narrow down  
 
 2. "repos" as an extract-like element [#89](https://github.com/openmindanesth/openmind/issues/89)
@@ -23,8 +21,6 @@
 <br>
 
 ## Open Issues
-
-<br>
 
 1. new tag: modality > observation > behavior /reflex [#87](https://github.com/openmindanesth/openmind/issues/87)
 
@@ -59,7 +55,6 @@
 <br>
 
 ## Future Work
-<br>
 
 1. night and day mode (highly irrelevant, but nice) [#51](https://github.com/openmindanesth/openmind/issues/51) 
 
