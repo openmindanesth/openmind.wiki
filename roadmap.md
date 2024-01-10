@@ -12,9 +12,13 @@
 
 6. Figure usage – legal issues [#101](https://github.com/openmindanesth/openmind/issues/101)
 
-4. Search by expression (advanced) [#61](https://github.com/openmindanesth/openmind/issues/61) > add search terms to narrow down  
+<br>
 
-1. Comment on relations [#81](https://github.com/openmindanesth/openmind/issues/81) > should be done from early on
+## Open Issues
+
+1. Search by expression (advanced) [#61](https://github.com/openmindanesth/openmind/issues/61) > add search terms to narrow down  
+
+2. Comment on relations [#81](https://github.com/openmindanesth/openmind/issues/81) > should be done from early on
 
 9. Detailed extract view [#25](https://github.com/openmindanesth/openmind/issues/25)
 
@@ -23,11 +27,6 @@
 9. Stats intro page [#46](https://github.com/openmindanesth/openmind/issues/46) /[#38](https://github.com/openmindanesth/openmind/issues/38) > landing page for overview
 
 2. "repos" as an extract-like element [#89](https://github.com/openmindanesth/openmind/issues/89)
-
-
-<br>
-
-## Open Issues
 
 1. new tag: modality > observation > behavior /reflex [#87](https://github.com/openmindanesth/openmind/issues/87)
 
