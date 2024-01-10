@@ -4,7 +4,7 @@
 
 1. Search by expression (advanced) [#61](https://github.com/openmindanesth/openmind/issues/61) > add search terms to narrow down  
 
-2. "repos" as an extract-like element [#89](https://github.com/openmindanesth/openmind/issues/89)
+2. Google docs /wordpress clone 
 
 24. OpenMindMaps – hyperthesis, group projects, and dynamic narratives based on the OM infrastructure [#58](https://github.com/openmindanesth/openmind/issues/58)
 
@@ -17,6 +17,9 @@
 23. Profiles [#16](https://github.com/openmindanesth/openmind/issues/16)
 
 9. Stats intro page [#46](https://github.com/openmindanesth/openmind/issues/46) /[#38](https://github.com/openmindanesth/openmind/issues/38) > landing page for overview
+
+2. "repos" as an extract-like element [#89](https://github.com/openmindanesth/openmind/issues/89)
+
 
 <br>
 
