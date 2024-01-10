@@ -4,7 +4,7 @@
 
 1. Search by expression (advanced) [#61](https://github.com/openmindanesth/openmind/issues/61) > add search terms to narrow down  
 
-2. Google docs /wordpress clone 
+2. OM cooperative text editor (Google docs clone) [#99](https://github.com/openmindanesth/openmind/issues/99)
 
 24. OpenMindMaps – hyperthesis, group projects, and dynamic narratives based on the OM infrastructure [#58](https://github.com/openmindanesth/openmind/issues/58)
 
