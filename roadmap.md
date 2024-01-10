@@ -2,13 +2,13 @@
 
 ## High Priority Issues
 
-1. Search by expression (advanced) [#61](https://github.com/openmindanesth/openmind/issues/61) > add search terms to narrow down  
+1. OM cooperative text editor (Google docs clone) [#99](https://github.com/openmindanesth/openmind/issues/99)
 
-2. OM cooperative text editor (Google docs clone) [#99](https://github.com/openmindanesth/openmind/issues/99)
-
-24. OpenMindMaps – hyperthesis, group projects, and dynamic narratives based on the OM infrastructure [#58](https://github.com/openmindanesth/openmind/issues/58)
+2. OpenMindMaps – hyperthesis, group projects, and dynamic narratives based on the OM infrastructure [#58](https://github.com/openmindanesth/openmind/issues/58)
 
 22. “related to": Network visualization [#52](https://github.com/openmindanesth/openmind/issues/52) 
+
+1. Search by expression (advanced) [#61](https://github.com/openmindanesth/openmind/issues/61) > add search terms to narrow down  
 
 1. Comment on relations [#81](https://github.com/openmindanesth/openmind/issues/81) > should be done from early on
 
