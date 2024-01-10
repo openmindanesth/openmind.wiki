@@ -8,9 +8,9 @@
 
 3. “related to": Network visualization [#52](https://github.com/openmindanesth/openmind/issues/52) 
 
-5. AI guided extract creation [#100](https://github.com/openmindanesth/openmind/issues/100)
-
 6. Figure usage – legal issues [#101](https://github.com/openmindanesth/openmind/issues/101)
+
+5. AI guided extract creation [#100](https://github.com/openmindanesth/openmind/issues/100)
 
 <br>
 
