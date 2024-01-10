@@ -4,7 +4,7 @@
 
 1. OM cooperative text editor (Google docs clone) [#99](https://github.com/openmindanesth/openmind/issues/99)
 
-2. OpenMindMaps – hyperthesis, group projects, and dynamic narratives based on the OM infrastructure [#58](https://github.com/openmindanesth/openmind/issues/58)
+2. OpenMindMaps [#58](https://github.com/openmindanesth/openmind/issues/58)
 
 3. “related to": Network visualization [#52](https://github.com/openmindanesth/openmind/issues/52) 
 
