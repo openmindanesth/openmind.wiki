@@ -6,9 +6,13 @@
 
 2. OpenMindMaps – hyperthesis, group projects, and dynamic narratives based on the OM infrastructure [#58](https://github.com/openmindanesth/openmind/issues/58)
 
-22. “related to": Network visualization [#52](https://github.com/openmindanesth/openmind/issues/52) 
+3. “related to": Network visualization [#52](https://github.com/openmindanesth/openmind/issues/52) 
 
-1. Search by expression (advanced) [#61](https://github.com/openmindanesth/openmind/issues/61) > add search terms to narrow down  
+5. AI guided extract creation [#100](https://github.com/openmindanesth/openmind/issues/100)
+
+6. Figure usage – legal issues [#101](https://github.com/openmindanesth/openmind/issues/101)
+
+4. Search by expression (advanced) [#61](https://github.com/openmindanesth/openmind/issues/61) > add search terms to narrow down  
 
 1. Comment on relations [#81](https://github.com/openmindanesth/openmind/issues/81) > should be done from early on
 
